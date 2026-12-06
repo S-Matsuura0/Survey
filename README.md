@@ -2,7 +2,7 @@
 
 
 <details>
-<summary>"Recommendation Unlearning(RecEraser)"</summary>
+<summary>"Recommendation Unlearning(**RecEraser**)"</summary>
 
 著者: C. Chen, F. Sun, M. Zhang, and B. Ding<br />
 発表場所: WWW<br />
@@ -14,7 +14,7 @@ GitHub: https://github.com/chenchongthu/Recommendation-Unlearning
 
 
 <details>
-<summary>"UltraRE: Enhancing RecEraser for Recommendation Unlearning via Error Decomposition"</summary>
+<summary>"**UltraRE**: Enhancing RecEraser for Recommendation Unlearning via Error Decomposition"</summary>
 
 著者: Y. Li, C. Chen, X. Zheng, W. Liu, L. Lyu, Y. Zhang, D. Meng, and J. Wang<br />
 発表場所: NeurIPS<br />
@@ -27,24 +27,26 @@ GitHub: https://github.com/ZhangYizhao/UltraRE
 
 
 <details>
-<summary>"Pre-training for Recommendation Unlearning(UnlearnRec)"</summary>
+<summary>"Pre-training for Recommendation Unlearning(**UnlearnRec**)"</summary>
 
 著者: Guoxuan Chen, Lianghao Xia, Chao Huang<br />
 発表場所: SIGIR<br />
 年度: 2025<br />
 内容: 削除要求から構築した影響依存行列と学習済み埋め込みを用いて、事前学習済みの影響エンコーダがアンラーニングに必要な埋め込み補正量を推定する手法を提案。<br />
 GitHub: https://github.com/HKUDS/UnlearnRec
+メモ:2026春PBL
 
 </details>
 
 <details>
-<summary>"ReCUR: Bipartite Graph Contrastive Unlearning with Influence Estimation for Privacy-Preserved Recommendation"</summary>
+<summary>"**ReCUR**: Bipartite Graph Contrastive Unlearning with Influence Estimation for Privacy-Preserved Recommendation"</summary>
 
 著者: Tzu-Hsuan Yang, Cheng-Te Li<br />
 発表場所: Machine Learning<br />
 年度: 2026<br />
 内容: 対照学習によって削除対象データの影響を忘却し、アイテムの影響推定とユーザーグループ別の重み付けによって推薦スコアを補正することで、忘却性能と推薦精度の維持を両立する手法を提案。<br />
 GitHub: https://github.com/tenyang1999/ReCUR
+メモ:2026秋PBL
 
 </details>
 
@@ -61,7 +63,7 @@ GitHub: https://github.com/tenyang1999/ReCUR
 #### 人気バイアス
 
 <details>
-<summary>"Model-Agnostic Counterfactual Reasoning for Eliminating Popularity Bias in Recommender System(MACR)"</summary>
+<summary>"Model-Agnostic Counterfactual Reasoning for Eliminating Popularity Bias in Recommender System(**MACR**)"</summary>
 
 著者: Tianxin Wei, Fuli Feng, Jiawei Chen, Ziwei Wu, Jinfeng Yi, Xiangnan He<br />
 発表場所: KDD<br />
@@ -73,7 +75,7 @@ GitHub: https://github.com/weitianxin/MACR
 
 
 <details>
-<summary>"EquiRate: Balanced Rating Injection Approach for Popularity Bias Mitigation in Recommender Systems"</summary>
+<summary>"**EquiRate**: Balanced Rating Injection Approach for Popularity Bias Mitigation in Recommender Systems"</summary>
 
 著者: Mert Gulsoy, Emre Yalcin, Alper Bilge<br />
 発表場所: PeerJ Computer Science<br />
@@ -85,7 +87,7 @@ GitHub: https://github.com/SiriusFoundation/EquiRate
 
 
 <details>
-<summary>"Disentangling User Interest and Conformity for Recommendation with Causal Embedding(DICE)"</summary>
+<summary>"Disentangling User Interest and Conformity for Recommendation with Causal Embedding(**DICE**)"</summary>
 
 著者: Yu Zheng, Chen Gao, Xiang Li, Xiangnan He, Depeng Jin, Yong Li<br />
 発表場所: WWW<br />
@@ -96,7 +98,7 @@ GitHub: https://github.com/tsinghua-fib-lab/DICE
 </details>
 
 <details>
-<summary>"Rethinking Popularity Bias in Collaborative Filtering via Analytical Vector Decomposition(DDC)"</summary>
+<summary>"Rethinking Popularity Bias in Collaborative Filtering via Analytical Vector Decomposition(**DDC**)"</summary>
   
 著者: Lingfeng Liu, Yixin Song, Dazhong Shen, Bing Yin, Hao Li, Yanyong Zhang, Chao Wang<br />
 発表場所: KDD<br />
@@ -121,7 +123,7 @@ GitHub: https://github.com/LingFeng-Liu-AI/DDC
 #### 評価指標
 
 <details>
-<summary>"User-centered Evaluation of Popularity Bias in Recommender Systems(ARP)"</summary>
+<summary>"User-centered Evaluation of Popularity Bias in Recommender Systems(**ARP**)"</summary>
 
 著者: Himan Abdollahpouri, Masoud Mansoury, Robin Burke, Bamshad Mobasher, Edward Malthouse<br />
 発表場所: UMAP<br />
@@ -141,7 +143,7 @@ GitHub: https://github.com/LingFeng-Liu-AI/DDC
 
 
 <details>
-<summary>"Rank and Relevance in Novelty and Diversity Metrics for Recommender Systems(EPC)"</summary>
+<summary>"Rank and Relevance in Novelty and Diversity Metrics for Recommender Systems(**EPC**)"</summary>
 
 著者: Saúl Vargas, Pablo Castells<br />
 発表場所: RecSys<br />
@@ -164,7 +166,7 @@ GitHub: https://github.com/LingFeng-Liu-AI/DDC
 
 
 <details>
-<summary>"Connecting User and Item Perspectives in Popularity Debiasing for Collaborative Recommendation(IEO, ISP)"</summary>
+<summary>"Connecting User and Item Perspectives in Popularity Debiasing for Collaborative Recommendation(**IEO**, **ISP**)"</summary>
 
 著者: Ludovico Boratto, Gianni Fenu, Mirko Marras<br />
 発表場所: Information Processing & Management<br />
@@ -196,7 +198,7 @@ GitHub: https://github.com/LingFeng-Liu-AI/DDC
 
 
 <details>
-<summary>"On the Effectiveness of Sampled Softmax Loss for Item Recommendation(Group-wise Recall)"</summary>
+<summary>"On the Effectiveness of Sampled Softmax Loss for Item Recommendation(**Group-wise Recall**)"</summary>
 
 著者: Jiancan Wu, Xiang Wang, Xingyu Gao, Jiawei Chen, Hongcheng Fu, Tianyu Qiu<br />
 発表場所: ACM Transactions on Information Systems (TOIS)<br />
@@ -222,7 +224,7 @@ GitHub (TensorFlow): https://github.com/wujcan/SSM-TensorFlow<br />
 
 
 <details>
-<summary>"Popularity-Opportunity Bias in Collaborative Filtering(PRU, PRI)"</summary>
+<summary>"Popularity-Opportunity Bias in Collaborative Filtering(**PRU**, **PRI**)"</summary>
 
 著者: Ziwei Zhu, Yun He, Xing Zhao, Yin Zhang, Jianling Wang, James Caverlee<br />
 発表場所: WSDM<br />
@@ -256,7 +258,7 @@ GitHub (TensorFlow): https://github.com/wujcan/SSM-TensorFlow<br />
 
 
 <details>
-<summary>"Balanced Quality Score: Measuring Popularity Debiasing in Recommendation(BQS)"</summary>
+<summary>"Balanced Quality Score: Measuring Popularity Debiasing in Recommendation(**BQS**)"</summary>
   
 著者: Erica Coppolillo, Marco Minici, Ettore Ritacco, Luciano Caroprese, Francesco Sergio Pisani, Giuseppe Manco<br />
 発表場所: ACM Transactions on Intelligent Systems and Technology (TIST)<br />
