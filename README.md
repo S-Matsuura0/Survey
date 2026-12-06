@@ -36,6 +36,27 @@ GitHub: https://github.com/ZhangYizhao/UltraRE
 </details>
 
 
+<details>
+<summary>"ReCUR: Bipartite Graph Contrastive Unlearning with Influence Estimation for Privacy-Preserved Recommendation"</summary>
+
+著者: Tzu-Hsuan Yang, Cheng-Te Li<br />
+発表場所: Machine Learning<br />
+年度: 2026<br />
+内容: 対照学習によって削除対象データの影響を忘却し、アイテムの影響推定とユーザーグループ別の重み付けによって推薦スコアを補正することで、忘却性能と推薦精度の維持を両立する手法を提案。<br />
+GitHub: https://github.com/tenyang1999/ReCUR
+
+</details>
+
+
+
+
+
+
+
+
+
+
+
 #### 人気バイアス
 
 <details>
@@ -84,16 +105,16 @@ GitHub: https://github.com/LingFeng-Liu-AI/DDC
 
 </details>
 
-<details>
-<summary>"ReCUR: Bipartite Graph Contrastive Unlearning with Influence Estimation for Privacy-Preserved Recommendation"</summary>
 
-著者: Tzu-Hsuan Yang, Cheng-Te Li<br />
-発表場所: Machine Learning<br />
-年度: 2026<br />
-内容: 対照学習によって削除対象データの影響を忘却し、アイテムの影響推定とユーザーグループ別の重み付けによって推薦スコアを補正することで、忘却性能と推薦精度の維持を両立する手法を提案。<br />
-GitHub: https://github.com/tenyang1999/ReCUR
 
-</details>
+
+
+
+
+
+
+
+
 
 
 #### 評価指標
